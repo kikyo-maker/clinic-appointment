@@ -10,3 +10,13 @@ target/
 Thumbs.db
 .DS_Store
 backend/uploads/
+
+# Course materials: publish blank templates only
+/docs/06-会议记录/*
+!/docs/06-会议记录/会议纪要模板.md
+/docs/07-最终报告/*
+!/docs/07-最终报告/报告模板.md
+/docs/private/
+/docs/**/*.docx
+/docs/**/*.pdf
+/docs/**/~$*
