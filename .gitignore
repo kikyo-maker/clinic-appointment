@@ -20,3 +20,7 @@ backend/uploads/
 /docs/**/*.docx
 /docs/**/*.pdf
 /docs/**/~$*
+
+# Public team guide only
+!/docs/00-项目管理/五人最终分工与三次会议计划.docx
+!/docs/00-项目管理/五人最终分工与三次会议计划.pdf
