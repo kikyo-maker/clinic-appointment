@@ -37,3 +37,7 @@
 - [前端预约页面](frontend/src/views/AppointmentBooking.vue) 供核对页面流程。
 - [数据库初始化脚本](db/init.sql) 供核对字段与关系。
 - [原项目 README](https://github.com/yishuo299/clinic-appointment/blob/a4fe71ab33289ed80c4287e1af28e36efaf4ffdf/README.md) 保留原运行说明。
+
+## 课程验收
+
+合稿前按[八讲课件对照表](docs/00-项目管理/课件对照.md)检查图表与用例之间的对应关系。
