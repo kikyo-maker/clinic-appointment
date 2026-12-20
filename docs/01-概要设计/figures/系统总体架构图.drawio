@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="系统总体架构图" id="A">
+    <mxGraphModel page="1" pageWidth="1500" pageHeight="1060" grid="1" gridSize="10" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" vertex="1" value="图 A-02     /     分层与包依赖" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=19;fontColor=#086B68;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="26" width="580" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" vertex="1" value="一次预约经过哪些层" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=36;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="68" width="900" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" vertex="1" value="医院门诊预约挂号管理系统" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=22;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="980" y="76" width="474" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="5" edge="1" parent="1" style="endArrow=none;endFill=0;endSize=10;strokeWidth=2;strokeColor=#BDD4DF;dashed=0;dashPattern=5 4;rounded=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="42" y="144" as="sourcePoint" />
+            <mxPoint x="1458" y="144" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" parent="1" vertex="1" value="虚线箭头从使用方指向提供方" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="162" width="860" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" vertex="1" value="UC03    提交预约" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=22;fontColor=#086B68;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="162" width="492" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" vertex="1" value="表示层" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#275A8E;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="236" width="191" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" vertex="1" value="Vue 3     views / api" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=18;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="283" width="191" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" vertex="1" value="" style="shape=folder;tabWidth=88;tabHeight=14;tabPosition=left;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=#275A8E;strokeWidth=2;fillColor=#EDF4FB;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="234" y="218" width="664" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="10" vertex="1" value="前端页面与请求封装" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#275A8E;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="22" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="10" vertex="1" value="患者预约页、医生队列页、管理员排班页" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="65" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" vertex="1" value="患者选定 S01，提交排班编号。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="240" width="498" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" vertex="1" value="页面不传患者编号。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="282" width="498" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" vertex="1" value="接口层" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#275A8E;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="394" width="191" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" vertex="1" value="Spring Web" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=18;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="441" width="191" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" vertex="1" value="" style="shape=folder;tabWidth=88;tabHeight=14;tabPosition=left;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=#275A8E;strokeWidth=2;fillColor=#EDF4FB;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="234" y="376" width="664" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="17" vertex="1" value="controller" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#275A8E;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="22" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="17" vertex="1" value="ScheduleController    /    AppointmentController" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="65" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=10;strokeWidth=2;strokeColor=#516E85;dashed=1;dashPattern=5 4;rounded=0;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" source="10" target="17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="566" y="332" as="sourcePoint" />
+            <mxPoint x="566" y="376" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" parent="1" vertex="1" value="校验登录状态与患者角色。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="398" width="498" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" vertex="1" value="接收请求并调用 book(dto)。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="440" width="498" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="1" vertex="1" value="业务层" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#086B68;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="552" width="191" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" vertex="1" value="Spring 事务" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=18;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="599" width="191" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="1" vertex="1" value="" style="shape=folder;tabWidth=88;tabHeight=14;tabPosition=left;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=#086B68;strokeWidth=2;fillColor=#E9F6F3;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="234" y="534" width="664" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="25" vertex="1" value="service" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#086B68;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="22" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="25" vertex="1" value="ScheduleService    /    AppointmentService" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="65" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="28" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=10;strokeWidth=2;strokeColor=#516E85;dashed=1;dashPattern=5 4;rounded=0;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" source="17" target="25">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="566" y="490" as="sourcePoint" />
+            <mxPoint x="566" y="534" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="29" parent="1" vertex="1" value="核对停诊状态、本人档案和重复预约。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="556" width="498" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="1" vertex="1" value="扣号与创建挂号单在同一事务内。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="598" width="498" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="1" vertex="1" value="数据访问层" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#275A8E;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="710" width="191" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="32" parent="1" vertex="1" value="MyBatis-Plus" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=18;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="757" width="191" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="33" parent="1" vertex="1" value="" style="shape=folder;tabWidth=88;tabHeight=14;tabPosition=left;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=#275A8E;strokeWidth=2;fillColor=#EDF4FB;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="234" y="692" width="664" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="34" parent="33" vertex="1" value="mapper" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#275A8E;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="22" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="35" parent="33" vertex="1" value="ScheduleMapper    /    AppointmentMapper" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="65" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="36" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=10;strokeWidth=2;strokeColor=#516E85;dashed=1;dashPattern=5 4;rounded=0;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" source="25" target="33">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="566" y="648" as="sourcePoint" />
+            <mxPoint x="566" y="692" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="37" parent="1" vertex="1" value="余号大于 0 才能扣减。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="714" width="498" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="38" parent="1" vertex="1" value="更新 0 行时停止建单并返回失败。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="756" width="498" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="39" parent="1" vertex="1" value="存储层" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#275A8E;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="868" width="191" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="40" parent="1" vertex="1" value="关系数据库" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=18;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="915" width="191" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="41" parent="1" vertex="1" value="" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=#275A8E;strokeWidth=2;fillColor=#EDF4FB;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="234" y="850" width="664" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="42" parent="41" vertex="1" value="MySQL" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=24;fontColor=#275A8E;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="22" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="43" parent="41" vertex="1" value="schedule    /    appointment    /    patient    /    doctor" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=center;spacing=0;">
+          <mxGeometry x="2" y="65" width="660" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="44" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=10;strokeWidth=2;strokeColor=#516E85;dashed=1;dashPattern=5 4;rounded=0;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" source="33" target="41">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="566" y="806" as="sourcePoint" />
+            <mxPoint x="566" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="45" parent="1" vertex="1" value="成功时余号减 1，挂号单为待就诊。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=1;fontSize=21;fontColor=#14334A;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="872" width="498" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="46" parent="1" vertex="1" value="提交后可按患者身份查询。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=20;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="964" y="914" width="498" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="47" edge="1" parent="1" style="endArrow=none;endFill=0;endSize=10;strokeWidth=2;strokeColor=#BDD4DF;dashed=0;dashPattern=5 4;rounded=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="42" y="988" as="sourcePoint" />
+            <mxPoint x="1458" y="988" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="48" parent="1" vertex="1" value="跨层约束    JwtInterceptor 建立用户上下文。预约与候诊共用 AppointmentService，图中省略返回方向和辅助类。" style="rounded=0;html=0;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontStyle=0;fontSize=19;fontColor=#446078;strokeColor=none;strokeWidth=2;fillColor=none;verticalAlign=middle;align=left;spacing=0;">
+          <mxGeometry x="42" y="998" width="1416" height="44" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
